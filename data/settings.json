@@ -1,0 +1,11 @@
+{
+  "criticalScoreThreshold": 3,
+  "dueSoonDays": 3,
+  "blockedWindowDays": 1,
+  "highPriorityWindowDays": 1,
+  "weightLate": 5,
+  "weightDueToday": 2,
+  "weightDueSoon": 1,
+  "weightBlockedNearDue": 3,
+  "weightHighPriorityNearDue": 2
+}

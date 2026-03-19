@@ -1,36 +1,33 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# VISTA Control Tower (`vista-app`)
 
-## Getting Started
+Aplicacao interna em `Next.js + Tailwind + TypeScript` para planejamento operacional dos pedidos VISTA.
 
-First, run the development server:
+## Fase 1 + Fase 2 implementadas
+
+- Dashboard, Kanban, Lista, Bloqueios e Planejamento por Tecnologia
+- Drag and drop com reordenacao de fila persistida
+- Ajuste manual de prazo com historico
+- Gestao de bloqueio com motivo obrigatorio
+- Busca global e filtros operacionais completos
+- Drawer de detalhes com itens do pedido e historico
+- API `GET/PUT /api/orders`
+- API `GET/PUT /api/settings`
+- Persistencia em arquivo local `data/orders.json`
+- Persistencia de regras em `data/settings.json`
+- Perfis de acesso na UI: `Operacao`, `Time VISTA`, `Lideranca`
+- Fonte de dados por ambiente: `DATA_SOURCE_KIND=file|sheets` (default: `file`)
+
+## Como rodar
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+cd /Users/macbookair/Documents/projeto_vista/vista-app
+PATH="/Users/macbookair/Documents/projeto_vista/.tools/node/bin:$PATH" npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Validacao local
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+cd /Users/macbookair/Documents/projeto_vista/vista-app
+PATH="/Users/macbookair/Documents/projeto_vista/.tools/node/bin:$PATH" npm run lint
+PATH="/Users/macbookair/Documents/projeto_vista/.tools/node/bin:$PATH" npx next build --webpack
+```

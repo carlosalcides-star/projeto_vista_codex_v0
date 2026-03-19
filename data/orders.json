@@ -1,0 +1,669 @@
+[
+  {
+    "id": "ord-1011",
+    "numeroPedido": "VISTA-1011",
+    "cliente": "Cliente 1011",
+    "loja": "LJ-Floripa",
+    "dataPedido": "2026-03-19",
+    "dataLimiteVista": "2026-03-21",
+    "dataLimiteOd": "2026-03-21",
+    "dataLimiteAtual": "2026-03-21",
+    "statusKanban": "Planejamento de Producao",
+    "posicaoFila": 1,
+    "prioridade": "Alta",
+    "bloqueado": false,
+    "motivoBloqueio": "",
+    "observacaoVista": "Pedido estrategico com margem alta",
+    "observacaoOd": "Fluxo normal",
+    "tecnologiaPrincipal": "Bordado",
+    "tecnologiasEnvolvidas": [
+      "Bordado"
+    ],
+    "qtdTotalItens": 2,
+    "qtdTotalPecas": 220,
+    "valorPedido": 5060,
+    "margemPedido": 0.41,
+    "atrasado": false,
+    "diasRestantes": 1,
+    "critico": true,
+    "criticidadeScore": 3,
+    "criticidadeMotivos": [
+      "Vence em ate 3 dias",
+      "Alta prioridade com prazo curto"
+    ],
+    "itens": [
+      {
+        "itemId": "1011-1",
+        "sku": "SKU-1011-A",
+        "referencia": "REF-1011-A",
+        "descricao": "Camiseta Premium",
+        "quantidade": 132,
+        "tecnologia": "Bordado",
+        "aplicacao": "Frente",
+        "observacao": "Conferir cor final"
+      },
+      {
+        "itemId": "1011-2",
+        "sku": "SKU-1011-B",
+        "referencia": "REF-1011-B",
+        "descricao": "Moletom Essential",
+        "quantidade": 88,
+        "tecnologia": "Bordado",
+        "aplicacao": "Costas",
+        "observacao": "Ajustar acabamento"
+      }
+    ],
+    "historico": [
+      {
+        "id": "h-1773952266149-x3vhme",
+        "tipoEvento": "status",
+        "valorAnterior": "Pedido Recebido",
+        "valorNovo": "Planejamento de Producao",
+        "observacao": "Atualizacao inicial",
+        "autor": "Sistema",
+        "origem": "sistema",
+        "dataEvento": "2026-03-19T20:31:06.149Z"
+      }
+    ]
+  },
+  {
+    "id": "ord-1012",
+    "numeroPedido": "VISTA-1012",
+    "cliente": "Cliente 1012",
+    "loja": "Outlet SP",
+    "dataPedido": "2026-03-19",
+    "dataLimiteVista": "2026-03-24",
+    "dataLimiteOd": "2026-03-24",
+    "dataLimiteAtual": "2026-03-24",
+    "statusKanban": "Pedido Recebido",
+    "posicaoFila": 1,
+    "prioridade": "Normal",
+    "bloqueado": false,
+    "motivoBloqueio": "",
+    "observacaoVista": "Pedido estrategico com margem alta",
+    "observacaoOd": "Fluxo normal",
+    "tecnologiaPrincipal": "DTF",
+    "tecnologiasEnvolvidas": [
+      "DTF"
+    ],
+    "qtdTotalItens": 2,
+    "qtdTotalPecas": 150,
+    "valorPedido": 3450,
+    "margemPedido": 0.41,
+    "atrasado": false,
+    "diasRestantes": 4,
+    "critico": false,
+    "criticidadeScore": 0,
+    "criticidadeMotivos": [],
+    "itens": [
+      {
+        "itemId": "1012-1",
+        "sku": "SKU-1012-A",
+        "referencia": "REF-1012-A",
+        "descricao": "Camiseta Premium",
+        "quantidade": 90,
+        "tecnologia": "DTF",
+        "aplicacao": "Frente",
+        "observacao": "Conferir cor final"
+      },
+      {
+        "itemId": "1012-2",
+        "sku": "SKU-1012-B",
+        "referencia": "REF-1012-B",
+        "descricao": "Moletom Essential",
+        "quantidade": 60,
+        "tecnologia": "DTF",
+        "aplicacao": "Costas",
+        "observacao": "Ajustar acabamento"
+      }
+    ],
+    "historico": [
+      {
+        "id": "h-1773952266150-0hh5bz",
+        "tipoEvento": "status",
+        "valorAnterior": "Pedido Recebido",
+        "valorNovo": "Pedido Recebido",
+        "observacao": "Atualizacao inicial",
+        "autor": "Sistema",
+        "origem": "sistema",
+        "dataEvento": "2026-03-19T20:31:06.150Z"
+      }
+    ]
+  },
+  {
+    "id": "ord-1013",
+    "numeroPedido": "VISTA-1013",
+    "cliente": "Cliente 1013",
+    "loja": "LJ-Curitiba",
+    "dataPedido": "2026-03-19",
+    "dataLimiteVista": "2026-03-18",
+    "dataLimiteOd": "2026-03-18",
+    "dataLimiteAtual": "2026-03-18",
+    "statusKanban": "Aguardando Aprovacao VISTA",
+    "posicaoFila": 1,
+    "prioridade": "Critica",
+    "bloqueado": true,
+    "motivoBloqueio": "Aguardando aprovacao de arte",
+    "observacaoVista": "Pedido estrategico com margem alta",
+    "observacaoOd": "Dependendo de retorno comercial",
+    "tecnologiaPrincipal": "OD / DTG",
+    "tecnologiasEnvolvidas": [
+      "OD / DTG"
+    ],
+    "qtdTotalItens": 2,
+    "qtdTotalPecas": 480,
+    "valorPedido": 11040,
+    "margemPedido": 0.41,
+    "atrasado": true,
+    "diasRestantes": -2,
+    "critico": true,
+    "criticidadeScore": 10,
+    "criticidadeMotivos": [
+      "Pedido atrasado",
+      "Bloqueado com prazo curto",
+      "Alta prioridade com prazo curto"
+    ],
+    "itens": [
+      {
+        "itemId": "1013-1",
+        "sku": "SKU-1013-A",
+        "referencia": "REF-1013-A",
+        "descricao": "Camiseta Premium",
+        "quantidade": 288,
+        "tecnologia": "OD / DTG",
+        "aplicacao": "Frente",
+        "observacao": "Conferir cor final"
+      },
+      {
+        "itemId": "1013-2",
+        "sku": "SKU-1013-B",
+        "referencia": "REF-1013-B",
+        "descricao": "Moletom Essential",
+        "quantidade": 192,
+        "tecnologia": "OD / DTG",
+        "aplicacao": "Costas",
+        "observacao": "Ajustar acabamento"
+      }
+    ],
+    "historico": [
+      {
+        "id": "h-1773952266150-e6cfwa",
+        "tipoEvento": "status",
+        "valorAnterior": "Pedido Recebido",
+        "valorNovo": "Aguardando Aprovacao VISTA",
+        "observacao": "Atualizacao inicial",
+        "autor": "Sistema",
+        "origem": "sistema",
+        "dataEvento": "2026-03-19T20:31:06.150Z"
+      }
+    ]
+  },
+  {
+    "id": "ord-1014",
+    "numeroPedido": "VISTA-1014",
+    "cliente": "Cliente 1014",
+    "loja": "LJ-Campinas",
+    "dataPedido": "2026-03-19",
+    "dataLimiteVista": "2026-03-19",
+    "dataLimiteOd": "2026-03-19",
+    "dataLimiteAtual": "2026-03-19",
+    "statusKanban": "Em Producao",
+    "posicaoFila": 1,
+    "prioridade": "Alta",
+    "bloqueado": false,
+    "motivoBloqueio": "",
+    "observacaoVista": "Pedido estrategico com margem alta",
+    "observacaoOd": "Fluxo normal",
+    "tecnologiaPrincipal": "Bordado",
+    "tecnologiasEnvolvidas": [
+      "Bordado"
+    ],
+    "qtdTotalItens": 2,
+    "qtdTotalPecas": 320,
+    "valorPedido": 7360,
+    "margemPedido": 0.41,
+    "atrasado": true,
+    "diasRestantes": -1,
+    "critico": true,
+    "criticidadeScore": 7,
+    "criticidadeMotivos": [
+      "Pedido atrasado",
+      "Alta prioridade com prazo curto"
+    ],
+    "itens": [
+      {
+        "itemId": "1014-1",
+        "sku": "SKU-1014-A",
+        "referencia": "REF-1014-A",
+        "descricao": "Camiseta Premium",
+        "quantidade": 192,
+        "tecnologia": "Bordado",
+        "aplicacao": "Frente",
+        "observacao": "Conferir cor final"
+      },
+      {
+        "itemId": "1014-2",
+        "sku": "SKU-1014-B",
+        "referencia": "REF-1014-B",
+        "descricao": "Moletom Essential",
+        "quantidade": 128,
+        "tecnologia": "Bordado",
+        "aplicacao": "Costas",
+        "observacao": "Ajustar acabamento"
+      }
+    ],
+    "historico": [
+      {
+        "id": "h-1773952266150-ld7od9",
+        "tipoEvento": "status",
+        "valorAnterior": "Pedido Recebido",
+        "valorNovo": "Em Producao",
+        "observacao": "Atualizacao inicial",
+        "autor": "Sistema",
+        "origem": "sistema",
+        "dataEvento": "2026-03-19T20:31:06.150Z"
+      }
+    ]
+  },
+  {
+    "id": "ord-1015",
+    "numeroPedido": "VISTA-1015",
+    "cliente": "Cliente 1015",
+    "loja": "LJ-Rio Sul",
+    "dataPedido": "2026-03-19",
+    "dataLimiteVista": "2026-03-20",
+    "dataLimiteOd": "2026-03-20",
+    "dataLimiteAtual": "2026-03-20",
+    "statusKanban": "Pronto para Producao",
+    "posicaoFila": 1,
+    "prioridade": "Critica",
+    "bloqueado": true,
+    "motivoBloqueio": "Aguardando aprovacao de arte",
+    "observacaoVista": "Pedido estrategico com margem alta",
+    "observacaoOd": "Dependendo de retorno comercial",
+    "tecnologiaPrincipal": "Misto",
+    "tecnologiasEnvolvidas": [
+      "Bordado",
+      "DTF"
+    ],
+    "qtdTotalItens": 2,
+    "qtdTotalPecas": 510,
+    "valorPedido": 11730,
+    "margemPedido": 0.41,
+    "atrasado": false,
+    "diasRestantes": 0,
+    "critico": true,
+    "criticidadeScore": 7,
+    "criticidadeMotivos": [
+      "Vence hoje",
+      "Bloqueado com prazo curto",
+      "Alta prioridade com prazo curto"
+    ],
+    "itens": [
+      {
+        "itemId": "1015-1",
+        "sku": "SKU-1015-A",
+        "referencia": "REF-1015-A",
+        "descricao": "Camiseta Premium",
+        "quantidade": 306,
+        "tecnologia": "Bordado",
+        "aplicacao": "Frente",
+        "observacao": "Conferir cor final"
+      },
+      {
+        "itemId": "1015-2",
+        "sku": "SKU-1015-B",
+        "referencia": "REF-1015-B",
+        "descricao": "Moletom Essential",
+        "quantidade": 204,
+        "tecnologia": "DTF",
+        "aplicacao": "Costas",
+        "observacao": "Ajustar acabamento"
+      }
+    ],
+    "historico": [
+      {
+        "id": "h-1773952266150-v989m5",
+        "tipoEvento": "status",
+        "valorAnterior": "Pedido Recebido",
+        "valorNovo": "Pronto para Producao",
+        "observacao": "Atualizacao inicial",
+        "autor": "Sistema",
+        "origem": "sistema",
+        "dataEvento": "2026-03-19T20:31:06.150Z"
+      }
+    ]
+  },
+  {
+    "id": "ord-1016",
+    "numeroPedido": "VISTA-1016",
+    "cliente": "Cliente 1016",
+    "loja": "LJ-Brasilia",
+    "dataPedido": "2026-03-19",
+    "dataLimiteVista": "2026-03-26",
+    "dataLimiteOd": "2026-03-26",
+    "dataLimiteAtual": "2026-03-26",
+    "statusKanban": "Planejamento de Producao",
+    "posicaoFila": 2,
+    "prioridade": "Normal",
+    "bloqueado": false,
+    "motivoBloqueio": "",
+    "observacaoVista": "Pedido estrategico com margem alta",
+    "observacaoOd": "Fluxo normal",
+    "tecnologiaPrincipal": "DTF",
+    "tecnologiasEnvolvidas": [
+      "DTF"
+    ],
+    "qtdTotalItens": 2,
+    "qtdTotalPecas": 90,
+    "valorPedido": 2070,
+    "margemPedido": 0.41,
+    "atrasado": false,
+    "diasRestantes": 6,
+    "critico": false,
+    "criticidadeScore": 0,
+    "criticidadeMotivos": [],
+    "itens": [
+      {
+        "itemId": "1016-1",
+        "sku": "SKU-1016-A",
+        "referencia": "REF-1016-A",
+        "descricao": "Camiseta Premium",
+        "quantidade": 54,
+        "tecnologia": "DTF",
+        "aplicacao": "Frente",
+        "observacao": "Conferir cor final"
+      },
+      {
+        "itemId": "1016-2",
+        "sku": "SKU-1016-B",
+        "referencia": "REF-1016-B",
+        "descricao": "Moletom Essential",
+        "quantidade": 36,
+        "tecnologia": "DTF",
+        "aplicacao": "Costas",
+        "observacao": "Ajustar acabamento"
+      }
+    ],
+    "historico": [
+      {
+        "id": "h-1773952266150-we1rs8",
+        "tipoEvento": "status",
+        "valorAnterior": "Pedido Recebido",
+        "valorNovo": "Planejamento de Producao",
+        "observacao": "Atualizacao inicial",
+        "autor": "Sistema",
+        "origem": "sistema",
+        "dataEvento": "2026-03-19T20:31:06.150Z"
+      }
+    ]
+  },
+  {
+    "id": "ord-1017",
+    "numeroPedido": "VISTA-1017",
+    "cliente": "Cliente 1017",
+    "loja": "LJ-Santos",
+    "dataPedido": "2026-03-19",
+    "dataLimiteVista": "2026-03-22",
+    "dataLimiteOd": "2026-03-22",
+    "dataLimiteAtual": "2026-03-22",
+    "statusKanban": "Pedido Recebido",
+    "posicaoFila": 2,
+    "prioridade": "Alta",
+    "bloqueado": false,
+    "motivoBloqueio": "",
+    "observacaoVista": "Pedido estrategico com margem alta",
+    "observacaoOd": "Fluxo normal",
+    "tecnologiaPrincipal": "OD / DTG",
+    "tecnologiasEnvolvidas": [
+      "OD / DTG"
+    ],
+    "qtdTotalItens": 2,
+    "qtdTotalPecas": 210,
+    "valorPedido": 4830,
+    "margemPedido": 0.41,
+    "atrasado": false,
+    "diasRestantes": 2,
+    "critico": false,
+    "criticidadeScore": 1,
+    "criticidadeMotivos": [
+      "Vence em ate 3 dias"
+    ],
+    "itens": [
+      {
+        "itemId": "1017-1",
+        "sku": "SKU-1017-A",
+        "referencia": "REF-1017-A",
+        "descricao": "Camiseta Premium",
+        "quantidade": 126,
+        "tecnologia": "OD / DTG",
+        "aplicacao": "Frente",
+        "observacao": "Conferir cor final"
+      },
+      {
+        "itemId": "1017-2",
+        "sku": "SKU-1017-B",
+        "referencia": "REF-1017-B",
+        "descricao": "Moletom Essential",
+        "quantidade": 84,
+        "tecnologia": "OD / DTG",
+        "aplicacao": "Costas",
+        "observacao": "Ajustar acabamento"
+      }
+    ],
+    "historico": [
+      {
+        "id": "h-1773952266150-5nyice",
+        "tipoEvento": "status",
+        "valorAnterior": "Pedido Recebido",
+        "valorNovo": "Pedido Recebido",
+        "observacao": "Atualizacao inicial",
+        "autor": "Sistema",
+        "origem": "sistema",
+        "dataEvento": "2026-03-19T20:31:06.150Z"
+      }
+    ]
+  },
+  {
+    "id": "ord-1018",
+    "numeroPedido": "VISTA-1018",
+    "cliente": "Cliente 1018",
+    "loja": "LJ-BH",
+    "dataPedido": "2026-03-19",
+    "dataLimiteVista": "2026-03-23",
+    "dataLimiteOd": "2026-03-23",
+    "dataLimiteAtual": "2026-03-23",
+    "statusKanban": "Pronto para Producao",
+    "posicaoFila": 2,
+    "prioridade": "Normal",
+    "bloqueado": false,
+    "motivoBloqueio": "",
+    "observacaoVista": "Pedido estrategico com margem alta",
+    "observacaoOd": "Fluxo normal",
+    "tecnologiaPrincipal": "Bordado",
+    "tecnologiasEnvolvidas": [
+      "Bordado"
+    ],
+    "qtdTotalItens": 2,
+    "qtdTotalPecas": 130,
+    "valorPedido": 2990,
+    "margemPedido": 0.41,
+    "atrasado": false,
+    "diasRestantes": 3,
+    "critico": false,
+    "criticidadeScore": 1,
+    "criticidadeMotivos": [
+      "Vence em ate 3 dias"
+    ],
+    "itens": [
+      {
+        "itemId": "1018-1",
+        "sku": "SKU-1018-A",
+        "referencia": "REF-1018-A",
+        "descricao": "Camiseta Premium",
+        "quantidade": 78,
+        "tecnologia": "Bordado",
+        "aplicacao": "Frente",
+        "observacao": "Conferir cor final"
+      },
+      {
+        "itemId": "1018-2",
+        "sku": "SKU-1018-B",
+        "referencia": "REF-1018-B",
+        "descricao": "Moletom Essential",
+        "quantidade": 52,
+        "tecnologia": "Bordado",
+        "aplicacao": "Costas",
+        "observacao": "Ajustar acabamento"
+      }
+    ],
+    "historico": [
+      {
+        "id": "h-1773952266150-4xuwrl",
+        "tipoEvento": "status",
+        "valorAnterior": "Pedido Recebido",
+        "valorNovo": "Pronto para Producao",
+        "observacao": "Atualizacao inicial",
+        "autor": "Sistema",
+        "origem": "sistema",
+        "dataEvento": "2026-03-19T20:31:06.150Z"
+      }
+    ]
+  },
+  {
+    "id": "ord-1019",
+    "numeroPedido": "VISTA-1019",
+    "cliente": "Cliente 1019",
+    "loja": "LJ-Porto",
+    "dataPedido": "2026-03-19",
+    "dataLimiteVista": "2026-03-17",
+    "dataLimiteOd": "2026-03-17",
+    "dataLimiteAtual": "2026-03-17",
+    "statusKanban": "Em Producao",
+    "posicaoFila": 2,
+    "prioridade": "Critica",
+    "bloqueado": true,
+    "motivoBloqueio": "Aguardando aprovacao de arte",
+    "observacaoVista": "Pedido estrategico com margem alta",
+    "observacaoOd": "Dependendo de retorno comercial",
+    "tecnologiaPrincipal": "DTF",
+    "tecnologiasEnvolvidas": [
+      "DTF"
+    ],
+    "qtdTotalItens": 2,
+    "qtdTotalPecas": 410,
+    "valorPedido": 9430,
+    "margemPedido": 0.41,
+    "atrasado": true,
+    "diasRestantes": -3,
+    "critico": true,
+    "criticidadeScore": 10,
+    "criticidadeMotivos": [
+      "Pedido atrasado",
+      "Bloqueado com prazo curto",
+      "Alta prioridade com prazo curto"
+    ],
+    "itens": [
+      {
+        "itemId": "1019-1",
+        "sku": "SKU-1019-A",
+        "referencia": "REF-1019-A",
+        "descricao": "Camiseta Premium",
+        "quantidade": 246,
+        "tecnologia": "DTF",
+        "aplicacao": "Frente",
+        "observacao": "Conferir cor final"
+      },
+      {
+        "itemId": "1019-2",
+        "sku": "SKU-1019-B",
+        "referencia": "REF-1019-B",
+        "descricao": "Moletom Essential",
+        "quantidade": 164,
+        "tecnologia": "DTF",
+        "aplicacao": "Costas",
+        "observacao": "Ajustar acabamento"
+      }
+    ],
+    "historico": [
+      {
+        "id": "h-1773952266150-axmp1a",
+        "tipoEvento": "status",
+        "valorAnterior": "Pedido Recebido",
+        "valorNovo": "Em Producao",
+        "observacao": "Atualizacao inicial",
+        "autor": "Sistema",
+        "origem": "sistema",
+        "dataEvento": "2026-03-19T20:31:06.150Z"
+      }
+    ]
+  },
+  {
+    "id": "ord-1020",
+    "numeroPedido": "VISTA-1020",
+    "cliente": "Cliente 1020",
+    "loja": "LJ-Sao Jose",
+    "dataPedido": "2026-03-19",
+    "dataLimiteVista": "2026-03-20",
+    "dataLimiteOd": "2026-03-20",
+    "dataLimiteAtual": "2026-03-20",
+    "statusKanban": "Aguardando Aprovacao VISTA",
+    "posicaoFila": 2,
+    "prioridade": "Alta",
+    "bloqueado": false,
+    "motivoBloqueio": "",
+    "observacaoVista": "Pedido estrategico com margem alta",
+    "observacaoOd": "Fluxo normal",
+    "tecnologiaPrincipal": "Misto",
+    "tecnologiasEnvolvidas": [
+      "Bordado",
+      "DTF"
+    ],
+    "qtdTotalItens": 2,
+    "qtdTotalPecas": 275,
+    "valorPedido": 6325,
+    "margemPedido": 0.41,
+    "atrasado": false,
+    "diasRestantes": 0,
+    "critico": true,
+    "criticidadeScore": 4,
+    "criticidadeMotivos": [
+      "Vence hoje",
+      "Alta prioridade com prazo curto"
+    ],
+    "itens": [
+      {
+        "itemId": "1020-1",
+        "sku": "SKU-1020-A",
+        "referencia": "REF-1020-A",
+        "descricao": "Camiseta Premium",
+        "quantidade": 165,
+        "tecnologia": "Bordado",
+        "aplicacao": "Frente",
+        "observacao": "Conferir cor final"
+      },
+      {
+        "itemId": "1020-2",
+        "sku": "SKU-1020-B",
+        "referencia": "REF-1020-B",
+        "descricao": "Moletom Essential",
+        "quantidade": 110,
+        "tecnologia": "DTF",
+        "aplicacao": "Costas",
+        "observacao": "Ajustar acabamento"
+      }
+    ],
+    "historico": [
+      {
+        "id": "h-1773952266150-b2kz1m",
+        "tipoEvento": "status",
+        "valorAnterior": "Pedido Recebido",
+        "valorNovo": "Aguardando Aprovacao VISTA",
+        "observacao": "Atualizacao inicial",
+        "autor": "Sistema",
+        "origem": "sistema",
+        "dataEvento": "2026-03-19T20:31:06.150Z"
+      }
+    ]
+  }
+]
